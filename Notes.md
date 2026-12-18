@@ -37,6 +37,13 @@ players must relog for a changed level to apply.
 - Mount: `./data/workshop`, nested inside the `./data/game` install volume.
 - Separate cache mount. Survives game revalidation and reinstall.
 
+## ZombieBuddy
+
+- Java agent for Java mods. `docker-entrypoint.sh` copies `ZombieBuddy.jar` from its workshop item into `/app` when newer, then launches with `-javaagent:ZombieBuddy.jar=policy=allow-all --`.
+- `allow-all`: every Java mod in the mod list loads without a prompt. The server has no display for approval dialogs.
+- A ZombieBuddy update reaches the server one boot later. The workshop download runs after the JVM starts.
+- Every player also needs ZombieBuddy installed on their own PC.
+
 ## Map load order
 
 - `Map=` folder order. Earlier entries win. Vanilla `Muldraugh, KY` last.
@@ -62,6 +69,10 @@ On every boot, `docker-entrypoint.sh` creates an `animsets` symlink beside each 
 under the workshop content. The patch runs at startup because workshop content is mounted and empty
 when the image is built. On a fresh host, mods download after the entrypoint runs, so the first boot
 may still log these errors; the next boot applies the links.
+
+While resolving `x_extends`, the engine also lowercases the mod folder and every name below
+`AnimSets`. For each mod with an `x_extends` AnimSets file, the entrypoint adds lowercase aliases
+for its mod folder and for each mixed-case file and folder under `AnimSets`.
 
 ## Mod sandbox options
 

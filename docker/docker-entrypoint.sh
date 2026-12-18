@@ -12,5 +12,27 @@ find /app/steamapps/workshop/content/108600 -type d -name AnimSets 2>/dev/null |
 	[ -e "$link" ] || ln -s AnimSets "$link"
 done
 
+# Mods using x_extends: lowercase aliases for the mod folder and AnimSets entries.
+WS_DIR=/app/steamapps/workshop/content/108600
+grep -rlF --include='*.xml' x_extends "$WS_DIR" 2>/dev/null | sed -E "s#^($WS_DIR/[0-9]+/mods/[^/]+)/.*#\1#" | sort -u | while read -r mod; do
+	mod_lower="$(dirname "$mod")/$(basename "$mod" | tr 'A-Z' 'a-z')"
+	[ -e "$mod_lower" ] || ln -s "$(basename "$mod")" "$mod_lower"
+	find "$mod" -path '*/AnimSets/*' -name '*[A-Z]*' | while read -r path; do
+		name="$(basename "$path")"
+		lower="$(dirname "$path")/$(printf '%s' "$name" | tr 'A-Z' 'a-z')"
+		[ -e "$lower" ] || ln -s "$name" "$lower"
+	done
+done
+
+# ZombieBuddy Java agent. Headless server, so no approval prompts.
+ZB_JAR=/app/steamapps/workshop/content/108600/3619862853/mods/ZombieBuddy/libs/ZombieBuddy.jar
+JVM_ARGS=()
+[ -f "$ZB_JAR" ] && cp -u "$ZB_JAR" /app/ZombieBuddy.jar
+if [ -f /app/ZombieBuddy.jar ]; then
+	JVM_ARGS=(-javaagent:ZombieBuddy.jar=policy=allow-all --)
+else
+	echo "WARNING: ZombieBuddy.jar missing. Java mods stay off until the next boot." >&2
+fi
+
 # Start the server and handle first-boot administration through stdin.
-exec ./start-server.sh -servername servertest
+exec ./start-server.sh "${JVM_ARGS[@]}" -servername servertest
