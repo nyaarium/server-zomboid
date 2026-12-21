@@ -34,5 +34,8 @@ else
 	echo "WARNING: ZombieBuddy.jar missing. Java mods stay off until the next boot." >&2
 fi
 
+# Tail this boot's player log onto stdout; exit with the server process.
+/usr/local/bin/player-log-tail.sh /root/Zomboid/Logs "$$" </dev/null &
+
 # Start the server and handle first-boot administration through stdin.
 exec ./start-server.sh "${JVM_ARGS[@]}" -servername servertest

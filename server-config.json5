@@ -14,9 +14,9 @@
         // Stdout substrings; gracefulExit distinguishes clean stops from the vendor's exit 0.
         ready: "SERVER STARTED",
         gracefulExit: "Shutdown handling finished",
-        // Not wired: connection events are in rotating Logs/<boot-time>_connections.txt files.
-        // playerJoin: event="fully-connected".*username="([^"]+)"
-        // playerLeave: event="disconnect" message="receive-disconnect".*username="([^"]+)"
+        // Player events come from the current boot's Logs/<boot-time>_user.txt tailed onto stdout.
+        playerJoin: "\"([^\"]+)\" fully connected",
+        playerLeave: "\"([^\"]+)\" disconnected player",
     },
     logging: {
         mode: "stdout",

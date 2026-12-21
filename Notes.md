@@ -44,6 +44,13 @@ players must relog for a changed level to apply.
 - A ZombieBuddy update reaches the server one boot later. The workshop download runs after the JVM starts.
 - Every player also needs ZombieBuddy installed on their own PC.
 
+## Player join and leave lines
+
+`docker/player-log-tail.sh` runs in the background before `start-server.sh` and echoes the current
+boot's `Logs/<boot-time>_user.txt` to stdout from line 1. It ignores files present at boot and
+switches to a newer `*_user.txt` when one appears. It exits with the server process. The join and
+leave patterns in `server-config.json5` match these lines.
+
 ## Map load order
 
 - `Map=` folder order. Earlier entries win. Vanilla `Muldraugh, KY` last.
