@@ -125,12 +125,12 @@
 | 3812702301 | `ViewpointAdvancedMovement`, `ViewpointAdvancedMovementServer`, ViewpointClassicCamera | Viewpoint Advanced Movement | gameplay | Prone, crouch, lean, jump, vault and climbing. Server part needs ZombieBuddy on the server. Classic camera off. |
 | 3818432217 | `ViewpointBodycam` | Immersive Camera Motion : Project Viewpoint Add-on | content | Camera inertia, footsteps, breathing and body sway. |
 | 3815544725 | `ViewpointImmersiveMap` | Viewpoint Immersive Map | ui | Press M to hold a live paper map. |
-| 3828228765 | `LiveWristwatch` | Viewpoint Wristwatch: Check the Time, Set Alarms, Live Watch Faces [B42] | ui | Worn watches show game time. A key raises the wrist. |
 | 3827791363 | `HandsOnViewpointCamera`, `HandsOnKahluaFix`, `HandsOnInteractionsVP`, HandsOnInteractionsIso | Hands-On Interactions | gameplay | Animated hands for doors, switches and carries. Viewpoint edition only. |
 | 3814560827 | `FishingView` | Viewpoint Fishing | gameplay | Visible fishing line and casting where you look. |
 | 3814994364 | `ViewpointForaging` | Viewpoint Foraging | ui | Foraging pins and search range in 3D view. |
 | 3807182783 | `VisibleVehicleCouplingB42` | Visible Vehicle Coupling | gameplay | Shows a rope, chain or sheet rope between towed vehicles. |
 | 3824354252 | `VVCViewpoint` | Visible Vehicle Coupling - Viewpoint Addon | content | Shows tow ropes, chains and cloth in 3D. |
+| 3817413313 | `ImmersiveDriving` | Project Viewpoint - Immersive Driving | content | Hands on the wheel, head turns and camera sway while driving. Needed for Vanilla Steering animations. |
 | 3835182791 | `ViewpointVanillaSteering` | Project Viewpoint - Vanilla Steering | content | Detailed steering wheels with steering animations. |
 | 3826550325 | `ViewpointInteriors` | Viewpoint Vehicle Interiors | content | Detailed vehicle cabins with working gauges. |
 | 3825724093 | `DeadWorksVehicleFramework` | DeadWorks Vehicle Framework [B42.22] | framework | Library for walkable 3D vehicle interiors. Needs ZombieBuddy on the server. |
