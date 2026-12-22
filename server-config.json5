@@ -28,4 +28,8 @@
         enterDelaySec: 60,
         forceKillSec: 300,
     },
+    // Steam downloads both again on boot. Everything else in data/ is backed up.
+    backup: {
+        exclude: ["game", "workshop"],
+    },
 }
