@@ -6,6 +6,12 @@ set -e
 
 cd /app
 
+# Server-only patches, overlaid onto installed workshop items each boot.
+for patch in /usr/local/share/server-patches/*/; do
+	item=/app/steamapps/workshop/content/108600/$(basename "$patch")
+	if [ -d "$item" ]; then cp -r "$patch". "$item"/; fi
+done
+
 # The engine lowercases x_extends paths; provide lowercase aliases on case-sensitive filesystems.
 find /app/steamapps/workshop/content/108600 -type d -name AnimSets 2>/dev/null | while read -r dir; do
 	link="$(dirname "$dir")/animsets"

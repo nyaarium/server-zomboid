@@ -33,3 +33,4 @@
 | 3422499950 | `SwampFoxsTacticalAxe` | Tactical Axe | content | Adds a lootable/craftable tactical axe, faster-swinging than the vanilla hatchet. | Not B42 compatible. Missing `Items/AttachedWeaponDefinitions` module. Attached-weapon definitions unregistered. |
 | 3828228765 | `LiveWristwatch` | Viewpoint Wristwatch: Check the Time, Set Alarms, Live Watch Faces [B42] | ui | Worn watches show game time. A key raises the wrist. | Hides the vanilla corner clock by default, even with no watch worn. Removed by owner. |
 | 3306168142 | `ConditionOnDash` | Condition On Dash | ui | Shows engine, battery and headlight condition in dashboard tooltips. | Realistic Dashboard & Gauges already enabled; explicitly incompatible with it. |
+| 3815544725 | `ViewpointImmersiveMap` | Viewpoint Immersive Map | ui | Press M to hold a live paper map. | Its paper map shows no Extraction Mode E markers. Removed by owner. |

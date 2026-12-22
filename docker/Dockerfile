@@ -50,6 +50,7 @@ RUN mkdir -p /root/steamcmd \
 COPY docker/install.sh /usr/local/bin/install.sh
 COPY docker/docker-entrypoint.sh /usr/local/bin/docker-entrypoint.sh
 COPY docker/player-log-tail.sh /usr/local/bin/player-log-tail.sh
+COPY docker/patches /usr/local/share/server-patches
 RUN chmod +x /usr/local/bin/install.sh /usr/local/bin/docker-entrypoint.sh /usr/local/bin/player-log-tail.sh
 
 WORKDIR /app

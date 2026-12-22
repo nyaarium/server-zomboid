@@ -67,6 +67,34 @@ leave patterns in `server-config.json5` match these lines.
   `servertest_spawnregions.lua`.
 - Restart after region-list changes.
 
+## Hideout onboarding table
+
+- Multi hideout mode. Hideout slot `s` is cell `(90 + s mod 32, 75 + s div 32)`. B42 cells are 256 tiles.
+- Cell `90:75`: shared lobby. Slots 1 to 512: identical copies from map `ExtractionModeHideouts`.
+- Onboarding table: Shoddy Table `carpentry_01_60` at local `127,138,0`.
+- World position: x = `cellX*256 + 127`, y = `cellY*256 + 138`. Slot 1: `23423,19338,0`. Slot 2: `23679,19338,0`.
+- A player's slot: `playerHideoutKeys` in `Saves/Multiplayer/servertest/global_mod_data.bin`, as `<user>` then `<cellX>:<cellY>`.
+- A player's position: run `save` in the console, then read table `networkPlayers` in `Saves/Multiplayer/servertest/players.db`.
+
+## Console commands
+
+- Give an item: `additem "<user>" "Base.LightBulb" 10`. Lit candle: `Base.CandleLit`.
+- The console cannot place items in the world.
+- `reloadlua` reloads only Lua files the game already loaded. Any other path: `Unknown Lua file`.
+
+## Onboarding kit
+
+Player must be online. Replace `<user>` with the account name from the join line.
+
+```
+additem "<user>" "Base.Matches" 1
+additem "<user>" "Base.CandleLit" 5
+additem "<user>" "Base.WaterBottle" 2
+additem "<user>" "Base.Cereal" 2
+```
+
+- `Base.WaterBottle` spawns full, 1 L. Water or carbonated water at random.
+
 ## AnimSets case workaround
 
 The engine lowercases paths while resolving `x_extends`. On Linux, that does not match mods'
@@ -80,6 +108,19 @@ may still log these errors; the next boot applies the links.
 While resolving `x_extends`, the engine also lowercases the mod folder and every name below
 `AnimSets`. For each mod with an `x_extends` AnimSets file, the entrypoint adds lowercase aliases
 for its mod folder and for each mixed-case file and folder under `AnimSets`.
+
+## Server patches
+
+Server-only fixes for mods. Clients never receive them; this works because `DoLuaChecksum=false`.
+
+- Layout: `docker/patches/<workshop id>/` mirrors `steamapps/workshop/content/108600/<workshop id>/`.
+- On every boot, the entrypoint copies each patch over its installed workshop item. It skips items that are not installed.
+- Add files; don't replace mod files. Put Lua in the mod's version folder under `media/lua/server/`.
+- Each patch prints a `[ServerPatch]` line when it loads.
+- Rebuilds on `start.sh game`. On a fresh host, the first boot skips patches for mods not yet downloaded.
+
+Patches:
+- `3120702374` Extra Gun Slot: registers the `holsterbackb` attachment location on the server.
 
 ## Mod sandbox options
 

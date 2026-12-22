@@ -126,7 +126,6 @@
 | 3847281630 | `VPUsefulPalletsSteel` | Useful Pallets - Project Viewpoint 3D Patch [B42] | content | 3D models for loaded Useful Pallets. |
 | 3812702301 | `ViewpointAdvancedMovement`, `ViewpointAdvancedMovementServer`, ViewpointClassicCamera | Viewpoint Advanced Movement | gameplay | Prone, crouch, lean, jump, vault and climbing. Server part needs ZombieBuddy on the server. Classic camera off. |
 | 3818432217 | `ViewpointBodycam` | Immersive Camera Motion : Project Viewpoint Add-on | content | Camera inertia, footsteps, breathing and body sway. |
-| 3815544725 | `ViewpointImmersiveMap` | Viewpoint Immersive Map | ui | Press M to hold a live paper map. |
 | 3827791363 | `HandsOnViewpointCamera`, `HandsOnKahluaFix`, `HandsOnInteractionsVP`, HandsOnInteractionsIso | Hands-On Interactions | gameplay | Animated hands for doors, switches and carries. Viewpoint edition only. |
 | 3814560827 | `FishingView` | Viewpoint Fishing | gameplay | Visible fishing line and casting where you look. |
 | 3814994364 | `ViewpointForaging` | Viewpoint Foraging | ui | Foraging pins and search range in 3D view. |
