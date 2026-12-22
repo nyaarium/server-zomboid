@@ -1,5 +1,6 @@
 | Workshop ID | Mod ID key(s) | Title | Type | Description |
 |---|---|---|---|---|
+| 3543229299 | `PROJECTRVInterior42` | [B42] Project RV Interior | content | Enterable furnished interiors for trucks and vans; loads first, needs map_distanciado. |
 | 3619862853 | `ZombieBuddy` | ZombieBuddy | framework | Loads Java mods via a JVM agent. Each client and the server need the jar and launch option. |
 | 3809306528 | `Viewpoint` | Project Viewpoint | framework | First- and third-person 3D view with its own renderer. Base of every Viewpoint add-on. |
 | 3810302175 | `PZVoxelStudioViewpoint` | 6282 3D models for Viewpoint [sour_kisel] | content | 3D models for furniture and props. Needed by several Viewpoint add-ons. |
@@ -176,6 +177,14 @@
 | 3825053877 | `DeadWorksZeds` | Gore Crawlers & Torn Zombies | content | Gory crawlers, 3D wounds and torn zombie skins. |
 | 3827957976 | `RealLimbs` | Project Real Limbs - Physics Bodies for Zombies | content | Physics ragdolls for zombies. Java. |
 | 3832452920 | `VisibleVehicleCorpsesCore`, `VisibleVehicleCorpsesVanilla`, `VisibleVehicleCorpses`, VisibleVehicleCorpsesMZ | Visible Vehicle Corpses | content | Corpses in car seats, isometric and Viewpoint. MZ off: needs MZInteriors. Loads after vehicles and Real Limbs. |
+| 2366717227 | `SwapIt` | Swap It | gameplay | Swaps the equipped weapon with the hotslotted one instead of holstering; needs Alerts and errorMagnifier. |
+| 3388844542 | `MinimalDisplayBarsNutritionsB42` | Minimal Display Bars + Nutritions + Discomfort [B41/B42.20] | ui | Adds stress, nutrition, sickness, wetness and discomfort bars to the HUD. |
+| 2845952197 | `SimpleReadWhileWalking41` | Read While Walking | gameplay | Read while walking and start or stop reading with a key; sandbox speed and fog options. |
+| 3717902500 | `JB_BugsInLights` | JB's Bugs In Lights [B42] | content | Renders seasonal bugs around outdoor lights; mod options control count and size. |
+| 2847184718 | `ProximityInventory` | Proximity Inventory B42.20+ | ui | Shows and loots all nearby containers in one page; sandbox zombie-only mode. |
+| 3778284920 | `PropaneRefuel` | Propane Refuelling at Gas Pumps | gameplay | Refill propane tanks, torches and lantern bottles at powered gas pumps; sandbox options. |
+| 3641048285 | `ItemCondition_KingEJ` | Item Condition Overlay (Build 42 Stable) | ui | Color-coded item condition bars, ammo counters and water fill bars on inventory and hotbar. |
+| 3687394815 | `TaillightsAndStoplights` | Taillights and Stoplights | content | Visible taillights, brake lights and reverse lights while driving cars and trailers. |
 
 ## Map load order
 
@@ -186,4 +195,5 @@ Map-cell mods only. Spawn-location mods use `servertest_spawnregions.lua`.
 | Map folder | Workshop ID |
 |---|---|
 | ExtractionMap | 3785397275 |
+| map_distanciado | 3543229299 |
 | Muldraugh, KY | - |
