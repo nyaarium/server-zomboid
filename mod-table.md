@@ -62,6 +62,7 @@
 | 2142622992 | `RepairAnyClothes` | Repair Any Clothes | gameplay | Makes all clothing items (vests, jumpsuits, shoes, etc.) repairable via tailoring. |
 | 2544353492 | `P4HasBeenRead` | Has Been Read | ui | Marks unread/partially-read books and other media with icon overlays. |
 | 3785397275 | `ExtractionMode` | Extraction Mode | gameplay | Persistent off-map hideout with a Tarkov-style raid loop. Includes map cells. |
+| 3800405362 | `ExtractionModePvPMap` | Extraction Mode Multi Hideout Map | content | Optional 512-cell hideout map pool for Extraction Mode's Coop/PvP Multi Hideout mode. Needs ExtractionMode. |
 | 2618213077 | `82oshkoshM911` | '82 Oshkosh M911 + Military Semi-Trailers | content | Adds the M911 semi-truck plus 5 military semi-trailers (one needs Tsar's Common Library for fuel). |
 | 2409333430 | `91range` | '91 RANGE ROVER Classic | content | Adds the '91 Range Rover Classic SUV with a full armor kit. |
 | 2625625421 | `isoContainers` | Containers! | content | Adds towable ISO shipping containers/fuel tanks for base storage; tanks need Tsar's Common Library. |
@@ -194,6 +195,7 @@ Map-cell mods only. Spawn-location mods use `servertest_spawnregions.lua`.
 
 | Map folder | Workshop ID |
 |---|---|
+| ExtractionModeHideouts | 3800405362 |
 | ExtractionMap | 3785397275 |
 | map_distanciado | 3543229299 |
 | Muldraugh, KY | - |
