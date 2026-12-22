@@ -34,3 +34,4 @@
 | 3828228765 | `LiveWristwatch` | Viewpoint Wristwatch: Check the Time, Set Alarms, Live Watch Faces [B42] | ui | Worn watches show game time. A key raises the wrist. | Hides the vanilla corner clock by default, even with no watch worn. Removed by owner. |
 | 3306168142 | `ConditionOnDash` | Condition On Dash | ui | Shows engine, battery and headlight condition in dashboard tooltips. | Realistic Dashboard & Gauges already enabled; explicitly incompatible with it. |
 | 3815544725 | `ViewpointImmersiveMap` | Viewpoint Immersive Map | ui | Press M to hold a live paper map. | Its paper map shows no Extraction Mode E markers. Removed by owner. |
+| 2503622437 | `SkillRecoveryJournal` | Skill Recovery Journal | gameplay | Craftable journals that recover a dead character's lost skills/recipes. | Replaced by Burd's Survival Journals; explicitly incompatible with it. |

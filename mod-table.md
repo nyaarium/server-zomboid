@@ -48,7 +48,7 @@
 | 3404392239 | `LargeDuffelBag` | Large Duffel Bag | content | Adds a craftable cosmetic retexture/remodel applied to the Large Backpack. |
 | 2974760428 | `NepNearbyTraps` | Nepenthe's Nearby Traps | gameplay | Lets traps stay active and trigger even while the player stands nearby. |
 | 3549290115 | `GRM-MyOwnWell`, GRM-MyOwnWell-50, GRM-MyOwnWell-SafeRemover | [B42.20] Ogrim Mod's - My Own Well | content | Adds craftable player-built wells with rain refill, splitting, and corpse-contamination mechanics. Two optional add-ons off. |
-| 2503622437 | `SkillRecoveryJournal` | Skill Recovery Journal | gameplay | Craftable journals that recover a dead character's lost skills/recipes. |
+| 3639628777 | `BurdSurvivalJournals` | Burd's Survival Journals (B41/42) | gameplay | Craftable journals that recover a dead character's skills, traits and recipes. Adds loot journals. |
 | 2553809727 | `KillCount` | KillCount | ui | Tracks and displays kills by weapon/category in a new character-window tab. |
 | 3120702374 | `BB_ExtraGunSlot` | Extra Gun Slot | content | Lets players attach a handgun to the vanilla belt slot. |
 | 3610677934 | `HBVCEFb42`, HBTacReload, HBAmmoCraft | [41/42.21MP] Visible Casing Ejection Framework - Hot Brass | content | Visible ejected casings. Tactical Reload and Ammocraft add-ons off. Loads before Gunworks. |
@@ -59,6 +59,7 @@
 | 3816324722 | `AttachmentsUI` | Attachments UI [B42] | ui | One window for a weapon's attachment slots and carried parts. |
 | 3838486440 | `InspectYourWeapon`, `InspectYourWeaponViewpoint` | Inspect your Weapon | ui | Inspect a weapon and estimate the ammo left. Viewpoint labels on. |
 | 2666336723 | `BurglarTrait` | Burglar Trait | gameplay | Adds a selectable Burglar trait granting starting mechanics/electrical skill. |
+| 3806020504 | `thisIsMe-Traits`, thisIsMe-TraitsMP, thisIsMeTraits_TraitsAsSkills | This Is Me - More Character Traits | gameplay | Adds character traits. Multiplayer social traits off: unfinished per the author. Traits As Skills add-on off. |
 | 2142622992 | `RepairAnyClothes` | Repair Any Clothes | gameplay | Makes all clothing items (vests, jumpsuits, shoes, etc.) repairable via tailoring. |
 | 2544353492 | `P4HasBeenRead` | Has Been Read | ui | Marks unread/partially-read books and other media with icon overlays. |
 | 3785397275 | `ExtractionMode` | Extraction Mode | gameplay | Persistent off-map hideout with a Tarkov-style raid loop. Includes map cells. |
