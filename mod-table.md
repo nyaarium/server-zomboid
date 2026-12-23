@@ -189,6 +189,14 @@
 | 3749026793 | `CVI` | [B42.20] Carry Visible Items In Hands [WIP] | content | Shows carried items such as buckets, wheels and radios in the hands. |
 | 3777587577 | `LGTapeXP` | LG Tape XP Indicator | ui | Shows the skills and recipes a VHS tape teaches on its tooltip. |
 | 3387957272 | `DetailedDescriptionsForOccupationsAndTraits` | [B42.23] Detailed Descriptions for Occupations and Traits | ui | Adds exact values to occupation and trait descriptions. |
+| 3816584372 | `ViewpointArsenal` | Viewpoint Arsenal - ADS & Optics | gameplay | Aiming down sights, red dots and magnified scopes. Loads after the gun mods and True Ballistics. |
+| 3811256204 | `ProjectViewpointQOL`, ProjectViewpointQOLControllerSupport | Project Viewpoint QOL | ui | Mouse control, looting and hotbar actions in first person. Controller support off. |
+| 3824459820 | `BuildYourOwnKayak` | Build Your Own Kayak [B42] | content | Craftable one-person kayak for rivers and lakes. |
+| 3813857786 | `Fletcher`, `FletcherViewpoint` | Fletcher: Archery Overhaul | content | Bows, crossbows, crafting and an Archery skill. Viewpoint Bridge on. |
+| 3795414660 | `FittedBarricades` | Fitted Barricades | content | Barricades cover the whole window or door. |
+| 3845862269 | `FittedBarricadesViewpoint` | Fitted Barricades - Viewpoint 3D Patch (B42) | content | 3D models for Fitted Barricades. |
+| 3794207681 | `FittedSheets` | Fitted Sheets | content | Sheets cover the whole window. |
+| 3844771339 | `FittedSheetsViewpoint` | Fitted Sheets - Viewpoint 3D Patch (B42) | content | 3D models for Fitted Sheets. |
 | 2313387159 | `BetterSortCC` | Better Sorting | ui | Detailed item categories for sorting. Loads last to cover other mods' items. |
 
 ## Map load order

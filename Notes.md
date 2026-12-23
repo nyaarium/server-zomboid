@@ -51,6 +51,12 @@ boot's `Logs/<boot-time>_user.txt` to stdout from line 1. It ignores files prese
 switches to a newer `*_user.txt` when one appears. It exits with the server process. The join and
 leave patterns in `server-config.json5` match these lines.
 
+## Mod list
+
+- `start.sh game` writes `Mods=`, `WorkshopItems=` and `Map=` from `mod-table.md` before every start.
+- Change mods in the table. Edits to those three lines in `servertest.ini` are overwritten.
+- The running game saves its ini from memory about every 10 minutes, so edits made while it runs are lost.
+
 ## Map load order
 
 - `Map=` folder order. Earlier entries win. Vanilla `Muldraugh, KY` last.
