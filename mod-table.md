@@ -10,7 +10,6 @@
 | 2920899878 | `ReloadAllMagazines` | [B41 / B42] Load All Magazines | ui | Right-click context menu option to load/unload all magazines of one type at once. |
 | 3199474685 | `LongStandingMetalConstructions` | Long-standing Metal Constructions | gameplay | Metal constructions/barricades ignore damage from small zombie hordes. |
 | 2812326159 | `SpnOpenCloth`, `SpnOpenClothBase` | Spongie's Open Jackets | gameplay | Lets vanilla jackets/shirts be opened, rolled, or tucked; both modules must be enabled. |
-| 2879745353 | `melos_tiles_for_miles_pack` | Melos Tiles for Miles Tilepack | content | Custom map tile sheet pack for mappers and the Brush Tool; author calls it a test build. |
 | 2447729538 | `FH` | Fluffy Hair [B41/B42] | content | Reshapes default hair under hats. Spongie's Hair requires it, so it loads first. |
 | 2463184726 | `SpnHair` | Spongie's Hair | content | Adds 80 new hairstyles for both body types. Requires FH above. |
 | 2684285534 | `SpnCloth` | Spongie's Clothing | content | Adds 28 new clothing items; hard-requires Spongie's Open Jackets (Base) enabled. |
@@ -36,7 +35,6 @@
 | 3389050623 | `AmmoLootDropB42`, `AmmoLootDropBox`, `AmmoLootDropCarton`, `AmmoLootDropWeapon` | Ammo Loot Drop · Zombies Drop Ammo B42 | gameplay | Gives zombies a chance to drop loose ammo, boxes, cartons, or guns; enable submods individually. |
 | 3077900375 | `ChuckleberryFinnAlertSystem` | Mod Update and Alert System | tool | Shows a changelog/news popup in the main and escape menus for the author's mods. |
 | 3395592779 | `MapSymbolsPlusDeon` | Map Symbols Plus (Stensil) | ui | Adds stencil-style custom symbols for drawing on the map. |
-| 3397198968 | `truemusic` | True Music B42 | content | Community-patched B42 port of True Music (boombox/pocket player/vinyl items); no bundled music. |
 | 3393821407 | `DBFaster25`, DBFaster50, DBFaster60, DBFaster70, DBFaster80 | [B42] Drag Bodies Faster | gameplay | Speeds up corpse dragging/pickup/drop. Set to +25%, the other four speeds off. |
 | 3399645148 | `MapSymbolsPlusDeonHand` | Map Symbols Plus (Hand-drawn) | ui | Adds hand-drawn style custom symbols for drawing on the map. |
 | 3391877435 | `BrandenburgEkronIrvingtonSpawnLocations` | [B42] Brandenburg, Ekron and Irvington Spawn Locations | content | Adds 36 spawn points across three custom towns (Brandenburg, Ekron, Irvington). |
@@ -106,8 +104,6 @@
 | 3815531837 | `ViewpointBunkerFix` | Viewpoint Bunker Fix | content | Fills in missing grass banks and angled walls on vanilla bunkers. |
 | 3846255100 | `ViewpointThickerWalls` | Project Viewpoint\Oldpoint - Wall Thickness [B42.23] (0 FPS COST) | content | Thicker walls in 3D views. |
 | 3840271323 | `GrassierGrassViewpoint` | Grassier Grass (Viewpoint 0.1.7) | content | 3D grass blades on grass floors. |
-| 3835034413 | ProjectReflections, `ProjectReflectionsNightly`, ProjectReflectionsV2 | Project Reflections | content | Live reflections on mirrors, windows and car glass. `ProjectReflectionsNightly` is Stable. Legacy and Experimental off. |
-| 3847720099 | `AtmosphericLight` | Atmospheric Light & Smoke (Project Viewpoint) | content | Lighting, weather and smoke shader pack. |
 | 3823979843 | `CeilingLights` | Ceiling Lights (Viewpoint) | content | 3D ceiling lamps in rooms that have a light. |
 | 3817294484 | `ViewpointRoofs` | Viewpoint - Roofs (WIP) | content | Adds the roof slopes, gables and walls the map leaves out. |
 | 3820833348 | `DGVWindows3D` | 3D Windows for Viewpoint [B42] | content | 3D windows and porch columns. |
@@ -181,11 +177,19 @@
 | 2366717227 | `SwapIt` | Swap It | gameplay | Swaps the equipped weapon with the hotslotted one instead of holstering; needs Alerts and errorMagnifier. |
 | 3388844542 | `MinimalDisplayBarsNutritionsB42` | Minimal Display Bars + Nutritions + Discomfort [B41/B42.20] | ui | Adds stress, nutrition, sickness, wetness and discomfort bars to the HUD. |
 | 2845952197 | `SimpleReadWhileWalking41` | Read While Walking | gameplay | Read while walking and start or stop reading with a key; sandbox speed and fog options. |
-| 3717902500 | `JB_BugsInLights` | JB's Bugs In Lights [B42] | content | Renders seasonal bugs around outdoor lights; mod options control count and size. |
 | 2847184718 | `ProximityInventory` | Proximity Inventory B42.20+ | ui | Shows and loots all nearby containers in one page; sandbox zombie-only mode. |
 | 3778284920 | `PropaneRefuel` | Propane Refuelling at Gas Pumps | gameplay | Refill propane tanks, torches and lantern bottles at powered gas pumps; sandbox options. |
 | 3641048285 | `ItemCondition_KingEJ` | Item Condition Overlay (Build 42 Stable) | ui | Color-coded item condition bars, ammo counters and water fill bars on inventory and hotbar. |
 | 3687394815 | `TaillightsAndStoplights` | Taillights and Stoplights | content | Visible taillights, brake lights and reverse lights while driving cars and trailers. |
+| 3624971238 | `YAPZLib` | Yet Another PZ Library | framework | Shared library. Needed by KI5 Mini-fixes. |
+| 3740300378 | `KI5minifixes` | KI5 Mini-fixes | gameplay | Small fixes for KI5 vehicles. Overrides some of their files, so it loads after them. Needs YAPZLib. |
+| 3501302358 | `VSUIKI5` | Vehicle Seat UI (KI5) | ui | Seat pictures for KI5 vehicles. Loads after them. |
+| 3387539308 | `AutoMechanics` | Auto Mechanics | gameplay | Train mechanics, strip a vehicle or inflate all tires in one click. |
+| 3671176591 | `dustinguished_bolt_cutters` | dustinguished bolt cutters | gameplay | Bolt cutters cut locks on garages, gates and shutters, and cut fences. Sandbox options. |
+| 3749026793 | `CVI` | [B42.20] Carry Visible Items In Hands [WIP] | content | Shows carried items such as buckets, wheels and radios in the hands. |
+| 3777587577 | `LGTapeXP` | LG Tape XP Indicator | ui | Shows the skills and recipes a VHS tape teaches on its tooltip. |
+| 3387957272 | `DetailedDescriptionsForOccupationsAndTraits` | [B42.23] Detailed Descriptions for Occupations and Traits | ui | Adds exact values to occupation and trait descriptions. |
+| 2313387159 | `BetterSortCC` | Better Sorting | ui | Detailed item categories for sorting. Loads last to cover other mods' items. |
 
 ## Map load order
 
