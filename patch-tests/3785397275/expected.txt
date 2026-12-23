@@ -1,0 +1,51 @@
+[ServerPatch] ExtractionMode: settings, solo Free Roam, landing, horde noise, helicopter noise
+[SoloTest] player's game told: zombies cannot attack = true, invincible = false
+[SoloTest] L1 landed 10s ago, never moved: clearing=true zombiesCannotAttack=true
+[SoloTest] L2 moved 5 tiles: clearing=false zombiesCannotAttack=true
+[SoloTest] 1 solo in town: state=RAID solo=true off=false leaving=false held=yes horde=later
+[SoloTest] 1 status: raidMode=2 border=false hordeText=true roadsBlocked=true
+[SoloTest] message: Leaving raid zone. Free roam in 5 seconds.
+[SoloTest] player's game told: zombies cannot attack = false, invincible = false
+[SoloTest] L3 left the cleared radius: clearing=false zombiesCannotAttack=false
+[SoloTest] 2 out of town 3s: state=RAID solo=true off=false leaving=true held=yes horde=later
+[SoloTest] message: Enjoy free roaming! Fire a flare at an extraction point to resume.
+[ServerPatch] ExtractionMode: raid 9101 left muldraugh, Extraction off
+[SoloTest] 3 out of town 8s: state=RAID solo=true off=true leaving=false held=yes horde=later
+[SoloTest] 3 status: raidMode=2 border=false hordeText=false roadsBlocked=true
+[SoloTest] 3 solo logged out over 10 min: state=RAID solo=true off=false leaving=false held=yes horde=later
+[SoloTest] 3 group logged out over 10 min: state=HIDEOUT solo=false off=false leaving=false held=no horde=none
+[SoloTest] hordes made due for raids 9101 and 9102
+[SoloTest] horde spawner called for raid 9102
+[SoloTest] 4 off with a horde due: state=RAID solo=true off=true leaving=false held=yes horde=due
+[SoloTest] 5 back in town: state=RAID solo=true off=true leaving=false held=yes horde=due
+[SoloTest] 5 status: raidMode=2 border=false hordeText=false roadsBlocked=true
+[SoloTest] flare fired for raid 9101
+[ServerPatch] ExtractionMode: raid 9101 fired a flare, Extraction on
+[SoloTest] H1 helicopter 30s out: noises=40 spread=up to 100 tiles reach=100 volume=10 allSame=true
+[SoloTest] H2 helicopter arriving: noises=40 spread=up to 20 tiles reach=100 volume=10 allSame=true
+[SoloTest] H3 between the 5s beats: noises=0 spread=on the tile reach=nil volume=nil allSame=true
+[SoloTest] H4 helicopter arrived: noises=5 spread=on the tile reach=12 volume=5 allSame=true
+[SoloTest] O1 walk-to-player orders that reached the mod: 0 of 3
+[SoloTest] N1 horde just arrived: noises=40 spread=up to 100 tiles reach=100 volume=10 allSame=true
+[SoloTest] N2 horde about to end: noises=40 spread=up to 20 tiles reach=100 volume=10 allSame=true
+[SoloTest] N3 no horde: noises=0 spread=on the tile reach=nil volume=nil allSame=true
+[SoloTest] 6 after the flare: state=EXTRACTING solo=true off=false leaving=false held=yes horde=later
+[SoloTest] 7 helicopter missed, in town: state=RAID solo=true off=false leaving=false held=yes horde=later
+[SoloTest] 7 status: raidMode=2 border=false hordeText=true roadsBlocked=true
+[SoloTest] message: Leaving raid zone. Free roam in 5 seconds.
+[SoloTest] 8 second resident moved in: state=RAID solo=false off=false leaving=false held=no horde=due
+[SoloTest] message: Enjoy free roaming! Fire a flare at an extraction point to resume.
+[ServerPatch] ExtractionMode: raid 9101 left muldraugh, Extraction off
+[SoloTest] 9 second resident moved out: state=RAID solo=true off=false leaving=false held=yes horde=due
+[SoloTest] 9 out of town again 8s: state=RAID solo=true off=true leaving=false held=yes horde=later
+[SoloTest] L4 long after the landing: clearing=false zombiesCannotAttack=false
+[SoloTest] phase 1 done
+[ServerPatch] ExtractionMode: settings, solo Free Roam, landing, horde noise, helicopter noise
+[SoloTest] restart, before the first tick, solo player who turned Extraction off: state=RAID solo=true off=true leaving=false held=yes horde=later
+[SoloTest] restart, before the first tick, solo player logged out: state=RAID solo=true off=false leaving=false held=yes horde=due
+[SoloTest] restart, before the first tick, group logged out: state=RAID solo=false off=false leaving=false held=no horde=later
+[SoloTest] horde spawner called for raid 9102
+[SoloTest] restart, 4s in, solo player who turned Extraction off: state=RAID solo=true off=true leaving=false held=yes horde=later
+[SoloTest] restart, 4s in, solo player logged out: state=RAID solo=true off=false leaving=false held=yes horde=due
+[SoloTest] restart, 4s in, group logged out: state=RAID solo=false off=false leaving=false held=no horde=later
+[SoloTest] phase 2 done

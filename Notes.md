@@ -88,6 +88,16 @@ leave patterns in `server-config.json5` match these lines.
 - The console cannot place items in the world.
 - `reloadlua` reloads only Lua files the game already loaded. Any other path: `Unknown Lua file`.
 
+## Player setup
+
+The server turns its mods on when a player joins. Body models load at game start, so these need a manual step.
+
+1. In the main menu, open Mods and turn on: Spongie's Character Customisation, Tomb's Player Body, Hotsco's New Body, Hotsco's New Body - Male, Hotsco's New Body EX.
+2. Leave the other Hotsco's and Tomb's entries off. The server runs without them.
+3. Restart the game, then join.
+
+Skipped: bodies and skin textures look wrong.
+
 ## Onboarding kit
 
 Player must be online. Replace `<user>` with the account name from the join line.
@@ -127,6 +137,8 @@ Server-only fixes for mods. Clients never receive them; this works because `DoLu
 
 Patches:
 - `3120702374` Extra Gun Slot: registers the `holsterbackb` attachment location on the server.
+- `3495594275` Lantern Fix: a picked-up upright candle keeps its item ID, so it can be placed upright and lit again.
+- `3785397275` Extraction Mode: enforced settings, solo Free Roam, no horde pursuit, longer landing safety, quieter helicopter noise. Rules, update steps and test: `patch-tests/3785397275/README.md`.
 
 ## Mod sandbox options
 
