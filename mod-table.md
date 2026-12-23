@@ -170,7 +170,8 @@
 | 3828758996 | `DetailedModelsMelee2` | Detailed Vanilla Models - Part 7: Melee II & Instruments | content | Detailed models for knives, spears, bats, sports gear and instruments. |
 | 3828759859 | `DetailedModelsSmoking` | Detailed Vanilla Models - Part 8: Smoking | content | Detailed models for cigarettes, cigars, lighters and matches. |
 | 3814472954 | `DesertCargo`, `ClothingJava1993` | Surplus & Thrift: The 1993 Wardrobe | content | 1993 surplus and thrift clothing. Clean Layers Java part on. |
-| 3815952291 | `BetterBodies`, BetterBodiesFaces, BetterBodiesGameHands, BetterBodiesNoUnderwear, `BetterBodiesJava` | Better Bodies | content | Sharper skins, and bodies that show weight, muscle and scars. Faces off: needs SPNCC. |
+| 3414634809 | `SPNCC`, SPNCCFaces, SPNCCDetails, SPNCCDetailsHD | Spongie's Character Customisation | ui | Character appearance editor. Needed by Hotsco's New Body. Face and detail packs off. |
+| 3429790870 | `TombBody`, TombBodyCustom, TombBodyTex, TombBodyTexDOLL, TombBodyTexNUDE | Tomb's Player Body Overhaul | content | Body models. Needed by Hotsco's New Body EX, which uses them for zombies. Textures and customisation off. |
 | 3825053877 | `DeadWorksZeds` | Gore Crawlers & Torn Zombies | content | Gory crawlers, 3D wounds and torn zombie skins. |
 | 3827957976 | `RealLimbs` | Project Real Limbs - Physics Bodies for Zombies | content | Physics ragdolls for zombies. Java. |
 | 3832452920 | `VisibleVehicleCorpsesCore`, `VisibleVehicleCorpsesVanilla`, `VisibleVehicleCorpses`, VisibleVehicleCorpsesMZ | Visible Vehicle Corpses | content | Corpses in car seats, isometric and Viewpoint. MZ off: needs MZInteriors. Loads after vehicles and Real Limbs. |
@@ -197,6 +198,9 @@
 | 3845862269 | `FittedBarricadesViewpoint` | Fitted Barricades - Viewpoint 3D Patch (B42) | content | 3D models for Fitted Barricades. |
 | 3794207681 | `FittedSheets` | Fitted Sheets | content | Sheets cover the whole window. |
 | 3844771339 | `FittedSheetsViewpoint` | Fitted Sheets - Viewpoint 3D Patch (B42) | content | 3D models for Fitted Sheets. |
+| 3824281294 | `ViewPointTreePack` | [Viewpoint] Lowpoly Tree Pack | content | 3D tree models. |
+| 3834786169 | `HotscoNewBody`, `HotscoNewBodyMale`, HNBXS, HNBS, HNBL, HNBXL | [B42.23] Hotsco's New Body<Beta> | content | Replaces both body models and refits vanilla clothing. Loads after other body, hair and face mods. Size presets off. |
+| 3834823670 | `HotscoNewBodyEX` | [B42.23] Hotsco's New Body EX | content | Viewpoint support, body slider and physics for Hotsco's New Body. Loads after it. Java. |
 | 2313387159 | `BetterSortCC` | Better Sorting | ui | Detailed item categories for sorting. Loads last to cover other mods' items. |
 
 ## Map load order
