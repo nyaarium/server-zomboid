@@ -139,6 +139,7 @@ Patches:
 - `3120702374` Extra Gun Slot: registers the `holsterbackb` attachment location on the server.
 - `3495594275` Lantern Fix: a picked-up upright candle keeps its item ID, so it can be placed upright and lit again.
 - `3785397275` Extraction Mode: enforced settings, solo Free Roam, no horde pursuit, longer landing safety, quieter helicopter noise. Rules, update steps and test: `patch-tests/3785397275/README.md`.
+- `3838190887` True Ballistics: server hit validation off, so strong gun hits are not counted as misses. The sandbox option alone does nothing on a dedicated server.
 
 ## Mod sandbox options
 
